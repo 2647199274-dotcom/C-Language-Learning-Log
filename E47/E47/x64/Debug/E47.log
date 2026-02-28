@@ -1,0 +1,7 @@
+﻿  game.c
+  test.c
+E:\bili\E47\E47\game.c(21,4): warning C4013: “printf”未定义；假设外部返回 int
+  正在生成代码...
+E:\bili\E47\E47\game.c(48,3): warning C4013: “scanf_s”未定义；假设外部返回 int
+E:\bili\E47\E47\game.c(72,11): warning C4013: “rand”未定义；假设外部返回 int
+  E47.vcxproj -> E:\bili\E47\x64\Debug\E47.exe

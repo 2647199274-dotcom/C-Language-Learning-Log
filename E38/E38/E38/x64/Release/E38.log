@@ -1,0 +1,7 @@
+﻿  FileName.cpp
+E:\E38\E38\FileName.cpp(22,10): warning C4477: “scanf_s”: 格式字符串“%s”需要类型“unsigned int”的参数，但可变参数 2 拥有了类型“size_t”
+  正在生成代码
+  Previous IPDB not found, fall back to full compilation.
+  All 7 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  E38.vcxproj -> E:\E38\E38\x64\Release\E38.exe

@@ -1,0 +1,3 @@
+﻿  E19.cpp
+E:\E19\E19\E19.cpp(6,10): warning C4477: “scanf_s”: 格式字符串“%d”需要类型“int *”的参数，但可变参数 1 拥有了类型“int”
+  E19.vcxproj -> E:\E19\x64\Debug\E19.exe

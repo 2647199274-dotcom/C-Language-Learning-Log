@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\E32\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{840E524D-5EE3-476F-B75F-A76FB0558570}|E32\\E32.vcxproj|E:\\E32\\E32\\E32.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{840E524D-5EE3-476F-B75F-A76FB0558570}|E32\\E32.vcxproj|solutionrelative:E32\\E32.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "E32.cpp",
+              "DocumentMoniker": "E:\\E32\\E32\\E32.cpp",
+              "RelativeDocumentMoniker": "E32\\E32.cpp",
+              "ToolTip": "E:\\E32\\E32\\E32.cpp",
+              "RelativeToolTip": "E32\\E32.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-07-05T03:40:30.56Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

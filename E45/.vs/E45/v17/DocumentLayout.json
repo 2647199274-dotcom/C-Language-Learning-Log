@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\bili\\E45\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB0E65D-F0E6-4013-B906-E9CF37B71C68}|E45\\E45.vcxproj|E:\\bili\\E45\\E45\\\u4E8C\u7EF4\u6570\u7EC4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2FB0E65D-F0E6-4013-B906-E9CF37B71C68}|E45\\E45.vcxproj|solutionrelative:E45\\\u4E8C\u7EF4\u6570\u7EC4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u4E8C\u7EF4\u6570\u7EC4.c",
+              "DocumentMoniker": "E:\\bili\\E45\\E45\\\u4E8C\u7EF4\u6570\u7EC4.c",
+              "RelativeDocumentMoniker": "E45\\\u4E8C\u7EF4\u6570\u7EC4.c",
+              "ToolTip": "E:\\bili\\E45\\E45\\\u4E8C\u7EF4\u6570\u7EC4.c",
+              "RelativeToolTip": "E45\\\u4E8C\u7EF4\u6570\u7EC4.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-09-12T06:34:26.255Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

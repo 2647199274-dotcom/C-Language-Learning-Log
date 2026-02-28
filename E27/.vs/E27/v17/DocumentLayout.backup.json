@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\E27\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FA70A73-11DA-4ED6-AD84-22A4D07F0500}|E27\\E27.vcxproj|E:\\E27\\E27\\\u6E05\u7406\u7F13\u51B2\u533A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3FA70A73-11DA-4ED6-AD84-22A4D07F0500}|E27\\E27.vcxproj|solutionrelative:E27\\\u6E05\u7406\u7F13\u51B2\u533A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u6E05\u7406\u7F13\u51B2\u533A.cpp",
+              "DocumentMoniker": "E:\\E27\\E27\\\u6E05\u7406\u7F13\u51B2\u533A.cpp",
+              "RelativeDocumentMoniker": "E27\\\u6E05\u7406\u7F13\u51B2\u533A.cpp",
+              "ToolTip": "E:\\E27\\E27\\\u6E05\u7406\u7F13\u51B2\u533A.cpp",
+              "RelativeToolTip": "E27\\\u6E05\u7406\u7F13\u51B2\u533A.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-07-02T07:35:13.616Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿  清理缓冲区.cpp
+E:\E27\E27\清理缓冲区.cpp(6,10): warning C4473: “scanf_s”: 没有为格式字符串传递足够的参数
+  E27.vcxproj -> E:\E27\E27\x64\Debug\E27.exe

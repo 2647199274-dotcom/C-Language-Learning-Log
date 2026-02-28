@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\bili\\E40\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F813085F-754F-49B0-BF77-C0D6A00D5435}|E40\\E40.vcxproj|E:\\bili\\E40\\E40\\FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F813085F-754F-49B0-BF77-C0D6A00D5435}|E40\\E40.vcxproj|solutionrelative:E40\\FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F813085F-754F-49B0-BF77-C0D6A00D5435}|E40\\E40.vcxproj|E:\\bili\\E40\\E40\\\u81EA\u5B9A\u4E49\u51FD\u6570\uFF1A\u4E24\u4E2A\u6570\u7684\u6700\u5927\u503C.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F813085F-754F-49B0-BF77-C0D6A00D5435}|E40\\E40.vcxproj|solutionrelative:E40\\\u81EA\u5B9A\u4E49\u51FD\u6570\uFF1A\u4E24\u4E2A\u6570\u7684\u6700\u5927\u503C.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileName.cpp",
+              "DocumentMoniker": "E:\\bili\\E40\\E40\\FileName.cpp",
+              "RelativeDocumentMoniker": "E40\\FileName.cpp",
+              "ToolTip": "E:\\bili\\E40\\E40\\FileName.cpp",
+              "RelativeToolTip": "E40\\FileName.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-07-08T07:50:55.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u81EA\u5B9A\u4E49\u51FD\u6570\uFF1A\u4E24\u4E2A\u6570\u7684\u6700\u5927\u503C.cpp",
+              "DocumentMoniker": "E:\\bili\\E40\\E40\\\u81EA\u5B9A\u4E49\u51FD\u6570\uFF1A\u4E24\u4E2A\u6570\u7684\u6700\u5927\u503C.cpp",
+              "RelativeDocumentMoniker": "E40\\\u81EA\u5B9A\u4E49\u51FD\u6570\uFF1A\u4E24\u4E2A\u6570\u7684\u6700\u5927\u503C.cpp",
+              "ToolTip": "E:\\bili\\E40\\E40\\\u81EA\u5B9A\u4E49\u51FD\u6570\uFF1A\u4E24\u4E2A\u6570\u7684\u6700\u5927\u503C.cpp",
+              "RelativeToolTip": "E40\\\u81EA\u5B9A\u4E49\u51FD\u6570\uFF1A\u4E24\u4E2A\u6570\u7684\u6700\u5927\u503C.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-07-08T03:49:58.959Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

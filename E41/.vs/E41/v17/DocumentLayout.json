@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\bili\\E41\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41D618BB-99D7-47C3-A076-E8038ADC1254}|E41\\E41.vcxproj|E:\\bili\\E41\\E41\\\u94FE\u5F0F\u8BBF\u95EE.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{41D618BB-99D7-47C3-A076-E8038ADC1254}|E41\\E41.vcxproj|solutionrelative:E41\\\u94FE\u5F0F\u8BBF\u95EE.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41D618BB-99D7-47C3-A076-E8038ADC1254}|E41\\E41.vcxproj|E:\\bili\\E41\\E41\\\u5D4C\u5957\u8C03\u7528.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{41D618BB-99D7-47C3-A076-E8038ADC1254}|E41\\E41.vcxproj|solutionrelative:E41\\\u5D4C\u5957\u8C03\u7528.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u94FE\u5F0F\u8BBF\u95EE.cpp",
+              "DocumentMoniker": "E:\\bili\\E41\\E41\\\u94FE\u5F0F\u8BBF\u95EE.cpp",
+              "RelativeDocumentMoniker": "E41\\\u94FE\u5F0F\u8BBF\u95EE.cpp",
+              "ToolTip": "E:\\bili\\E41\\E41\\\u94FE\u5F0F\u8BBF\u95EE.cpp",
+              "RelativeToolTip": "E41\\\u94FE\u5F0F\u8BBF\u95EE.cpp",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-07-09T03:34:22.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u5D4C\u5957\u8C03\u7528.cpp",
+              "DocumentMoniker": "E:\\bili\\E41\\E41\\\u5D4C\u5957\u8C03\u7528.cpp",
+              "RelativeDocumentMoniker": "E41\\\u5D4C\u5957\u8C03\u7528.cpp",
+              "ToolTip": "E:\\bili\\E41\\E41\\\u5D4C\u5957\u8C03\u7528.cpp",
+              "RelativeToolTip": "E41\\\u5D4C\u5957\u8C03\u7528.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-07-08T12:06:50.453Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

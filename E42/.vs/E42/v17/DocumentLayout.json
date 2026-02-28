@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\bili\\E42\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|E:\\bili\\E42\\E42\\\u8BA1\u7B97\u673A.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|solutionrelative:E42\\\u8BA1\u7B97\u673A.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|E:\\bili\\E42\\E42\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|solutionrelative:E42\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|E:\\bili\\E42\\E42\\add.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|solutionrelative:E42\\add.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|E:\\bili\\E42\\E42\\sub.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|solutionrelative:E42\\sub.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|E:\\bili\\E42\\E42\\sub.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|solutionrelative:E42\\sub.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|E:\\bili\\E42\\E42\\mul.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|solutionrelative:E42\\mul.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|E:\\bili\\E42\\E42\\mul.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|solutionrelative:E42\\mul.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|E:\\bili\\E42\\E42\\div.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|solutionrelative:E42\\div.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|E:\\bili\\E42\\E42\\div.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4774FF31-5B2E-4359-A7C4-B0FC3931EFCB}|E42\\E42.vcxproj|solutionrelative:E42\\div.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "div.c",
+              "DocumentMoniker": "E:\\bili\\E42\\E42\\div.c",
+              "RelativeDocumentMoniker": "E42\\div.c",
+              "ToolTip": "E:\\bili\\E42\\E42\\div.c",
+              "RelativeToolTip": "E42\\div.c",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-07-09T04:24:27.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "div.h",
+              "DocumentMoniker": "E:\\bili\\E42\\E42\\div.h",
+              "RelativeDocumentMoniker": "E42\\div.h",
+              "ToolTip": "E:\\bili\\E42\\E42\\div.h",
+              "RelativeToolTip": "E42\\div.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-07-09T04:24:06.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "mul.c",
+              "DocumentMoniker": "E:\\bili\\E42\\E42\\mul.c",
+              "RelativeDocumentMoniker": "E42\\mul.c",
+              "ToolTip": "E:\\bili\\E42\\E42\\mul.c",
+              "RelativeToolTip": "E42\\mul.c",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-07-09T04:20:35.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "mul.h",
+              "DocumentMoniker": "E:\\bili\\E42\\E42\\mul.h",
+              "RelativeDocumentMoniker": "E42\\mul.h",
+              "ToolTip": "E:\\bili\\E42\\E42\\mul.h",
+              "RelativeToolTip": "E42\\mul.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-07-09T04:19:55.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "sub.c",
+              "DocumentMoniker": "E:\\bili\\E42\\E42\\sub.c",
+              "RelativeDocumentMoniker": "E42\\sub.c",
+              "ToolTip": "E:\\bili\\E42\\E42\\sub.c",
+              "RelativeToolTip": "E42\\sub.c",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-07-09T04:15:03.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "sub.h",
+              "DocumentMoniker": "E:\\bili\\E42\\E42\\sub.h",
+              "RelativeDocumentMoniker": "E42\\sub.h",
+              "ToolTip": "E:\\bili\\E42\\E42\\sub.h",
+              "RelativeToolTip": "E42\\sub.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-07-09T04:14:07.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "add.h",
+              "DocumentMoniker": "E:\\bili\\E42\\E42\\add.h",
+              "RelativeDocumentMoniker": "E42\\add.h",
+              "ToolTip": "E:\\bili\\E42\\E42\\add.h",
+              "RelativeToolTip": "E42\\add.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-07-09T04:03:02.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "add.c",
+              "DocumentMoniker": "E:\\bili\\E42\\E42\\add.c",
+              "RelativeDocumentMoniker": "E42\\add.c",
+              "ToolTip": "E:\\bili\\E42\\E42\\add.c",
+              "RelativeToolTip": "E42\\add.c",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-07-09T04:02:44.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u8BA1\u7B97\u673A.c",
+              "DocumentMoniker": "E:\\bili\\E42\\E42\\\u8BA1\u7B97\u673A.c",
+              "RelativeDocumentMoniker": "E42\\\u8BA1\u7B97\u673A.c",
+              "ToolTip": "E:\\bili\\E42\\E42\\\u8BA1\u7B97\u673A.c",
+              "RelativeToolTip": "E42\\\u8BA1\u7B97\u673A.c",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABkAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-07-09T04:05:11.61Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

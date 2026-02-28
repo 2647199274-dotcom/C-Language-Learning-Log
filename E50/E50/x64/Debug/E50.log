@@ -1,0 +1,14 @@
+﻿  E50.c
+E:\bili\E50\E50\E50.c(12,9): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“int *”
+E:\bili\E50\E50\E50.c(12,9): warning C4313: "printf": 格式字符串中的 "%d" 与类型为 "int *" 的参数 1 冲突
+E:\bili\E50\E50\E50.c(13,9): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“int *”
+E:\bili\E50\E50\E50.c(13,9): warning C4313: "printf": 格式字符串中的 "%d" 与类型为 "int *" 的参数 1 冲突
+E:\bili\E50\E50\E50.c(14,9): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“__int64”
+      E:\bili\E50\E50\E50.c(14,9):
+      请考虑在格式字符串中使用“%lld”
+      E:\bili\E50\E50\E50.c(14,9):
+      请考虑在格式字符串中使用“%Id”
+      E:\bili\E50\E50\E50.c(14,9):
+      请考虑在格式字符串中使用“%I64d”
+  
+  E50.vcxproj -> E:\bili\E50\x64\Debug\E50.exe
